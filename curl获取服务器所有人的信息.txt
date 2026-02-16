@@ -1,0 +1,77 @@
+curl -X POST 'https://g79apigatewayobt.minecraft.cn/rental-server-player/query/search-by-server' -H 'User-Agent: libhttpclient/1.0.0.0' -H 'Accept-Encoding: gzip' -H 'Content-Type: application/json' -H 'x_trace_id: mvd3iaKkZI3HF2MaWEfq7HxQ2BuqWjMK' -H 'priority: u=3' -H 'user-id: 2934316606' -H 'accept-language: zh-CN,zh-Hans;q=0.9' -H 'user-token: 63gtajYgunyvoTQ81' -d '{"status": 0, "server_id": "4685846652261713033", "order_type": 1, "is_online": true, "length": 50, "offset": 0}'
+
+下面是响应信息 
+ {
+"code": 0,
+"message": "正常返回",
+"details": "",
+"entities": [
+{
+"entity_id": "734470038",
+"server_id": "4685846652261713033",
+"user_id": "2908142246",
+"name": "罒霍金罒",
+"status": 0,
+"create_ts": 1771169581,
+"delete_ts": 0,
+"headImage": "http://x19.fp.ps.netease.com/file/6969f51df50282c71418b4dfB6KVMgdt07",
+"frame_id": "https://x19.fp.ps.netease.com/file/5b0621055e602717a0751356PB1UpiEr",
+"pe_growth": {
+"exp": 1448,
+"lv": 37,
+"decorate": [],
+"msg_background_id": 0,
+"chat_bubble_id": 95,
+"is_vip": false,
+"is_vip_expr": false,
+"need_exp": 1980
+},
+"is_online": true
+},
+{
+"entity_id": "734452170",
+"server_id": "4685846652261713033",
+"user_id": "3036668143",
+"name": "羞耻之心的小号",
+"status": 0,
+"create_ts": 1771167649,
+"delete_ts": 0,
+"headImage": "http://x19.fp.ps.netease.com/file/69859b8d8b406c0f44db899cKHAjultr07",
+"frame_id": "https://x19.fp.ps.netease.com/file/694df35a66c8e65536d83f34AGlK8jkX07",
+"pe_growth": {
+"exp": 66,
+"lv": 11,
+"decorate": [],
+"msg_background_id": 0,
+"chat_bubble_id": 0,
+"is_vip": false,
+"is_vip_expr": false,
+"need_exp": 230
+},
+"is_online": true
+},
+{
+"entity_id": "734478166",
+"server_id": "4685846652261713033",
+"user_id": "2783779465",
+"name": "金豆小金毛",
+"status": 0,
+"create_ts": 1771170620,
+"delete_ts": 0,
+"headImage": "https://x19.fp.ps.netease.com/file/68523032068eed682dd404d6wdKHrm1B06",
+"frame_id": "https://x19.fp.ps.netease.com/file/64ae7241fc3e6eaa6a2de3cflOHWJ2at05",
+"pe_growth": {
+"exp": 702,
+"lv": 38,
+"decorate": [],
+"msg_background_id": 0,
+"chat_bubble_id": 0,
+"is_vip": false,
+"is_vip_expr": false,
+"need_exp": 2200
+},
+"is_online": true
+}
+],
+"total": 100
+} 响应信息
